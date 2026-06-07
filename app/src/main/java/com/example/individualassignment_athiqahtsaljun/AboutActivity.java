@@ -31,7 +31,7 @@ public class AboutActivity extends AppCompatActivity {
         tvStudentId.setText("2025117851");
         tvCourse.setText("ICT602 - Mobile Technology");
         tvCopyright.setText("© 2025 Athiqah Tsaljun Binti Muhammad Khairi. All rights reserved.");
-        tvGithubUrl.setText("github.com/yourusername/yourrepo");
+        tvGithubUrl.setText("https://github.com/athiqahk/IndividualAssignment_AthiqahTsaljun");
 
         // ── Make the GitHub URL open in browser when tapped ──
         tvGithubUrl.setOnClickListener(v -> {
