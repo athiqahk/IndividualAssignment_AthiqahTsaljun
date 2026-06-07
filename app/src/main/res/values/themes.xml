@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme — now WITH an action bar so the title bar,
+         back arrows and the options menu (Theme / About) are visible. -->
+    <style name="Base.Theme.IndividualAssignment_AthiqahTsaljun" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+
+        <!-- Branded coloured title bar -->
+        <item name="actionBarStyle">@style/Brand.ActionBar</item>
+        <item name="actionBarTheme">@style/Brand.ActionBar.Overlay</item>
+    </style>
+
+    <style name="Theme.IndividualAssignment_AthiqahTsaljun" parent="Base.Theme.IndividualAssignment_AthiqahTsaljun" />
+
+    <!-- Solid coloured action bar with white title text -->
+    <style name="Brand.ActionBar" parent="Widget.AppCompat.ActionBar.Solid">
+        <item name="background">@color/primary</item>
+        <item name="titleTextStyle">@style/Brand.ActionBar.Title</item>
+    </style>
+
+    <style name="Brand.ActionBar.Title" parent="TextAppearance.AppCompat.Widget.ActionBar.Title">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- Makes the back arrow / overflow icons white on the coloured bar -->
+    <style name="Brand.ActionBar.Overlay" parent="">
+        <item name="colorControlNormal">@color/white</item>
+    </style>
+
+</resources>

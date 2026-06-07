@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme overrides. Same names as light so layouts need no changes. -->
+    <color name="primary">#5E9CEA</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="background">#121212</color>
+    <color name="text_primary">#ECECEC</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="divider">#2A2A2A</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_stroke">#333333</color>
+    <color name="circle_fill">#11304A</color>
+</resources>

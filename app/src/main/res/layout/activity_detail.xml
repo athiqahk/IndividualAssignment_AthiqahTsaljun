@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Detail card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Bill Details" android:textStyle="bold"
+                android:textSize="17sp" android:layout_marginBottom="16dp"/>
+
+            <!-- Month -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Month" android:textColor="@color/text_secondary"
+                android:textSize="12sp"/>
+            <TextView android:id="@+id/tvDetailMonth"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Units -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Units Used (kWh)" android:textColor="@color/text_secondary"
+                android:textSize="12sp"/>
+            <TextView android:id="@+id/tvDetailUnits"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Rebate -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Rebate" android:textColor="@color/text_secondary"
+                android:textSize="12sp"/>
+            <TextView android:id="@+id/tvDetailRebate"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Total Charges -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Total Charges" android:textColor="@color/text_secondary"
+                android:textSize="12sp"/>
+            <TextView android:id="@+id/tvDetailTotalCharges"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="16sp" android:textStyle="bold"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Final Cost -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Final Cost (after rebate)" android:textColor="@color/text_secondary"
+                android:textSize="12sp"/>
+            <TextView android:id="@+id/tvDetailFinalCost"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="18sp" android:textStyle="bold"
+                android:textColor="@color/primary"/>
+
+        </LinearLayout>
+
+        <!-- Edit Section -->
+        <LinearLayout
+            android:id="@+id/layoutEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp"
+            android:visibility="gone">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Edit Record" android:textStyle="bold"
+                android:textSize="17sp" android:layout_marginBottom="16dp"/>
+
+            <!-- Month Spinner -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Month" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+            <Spinner android:id="@+id/spinnerEditMonth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Units -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Units Used (kWh)" android:textStyle="bold"
+                android:layout_marginBottom="6dp"/>
+            <EditText android:id="@+id/etEditUnits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:hint="Enter units (1 – 1000)"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Rebate: slider + exact decimal box -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Rebate Percentage (0% – 5%)" android:textStyle="bold"
+                android:layout_marginBottom="6dp"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderEditRebate"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:valueFrom="0.0"
+                    android:valueTo="5.0"
+                    android:stepSize="0.05"
+                    android:value="0.0" />
+
+                <EditText
+                    android:id="@+id/etEditRebate"
+                    android:layout_width="84dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:gravity="center"
+                    android:hint="@string/rebate_hint"
+                    android:inputType="numberDecimal"
+                    android:maxLength="5"
+                    android:text="0" />
+            </LinearLayout>
+            <TextView android:id="@+id/tvEditRebateValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rebate: 0%"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Save button -->
+            <Button android:id="@+id/btnSaveEdit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Save Changes"/>
+
+        </LinearLayout>
+
+        <!-- Edit toggle button -->
+        <Button android:id="@+id/btnEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Record"
+            android:layout_marginBottom="10dp"/>
+
+        <!-- Delete button -->
+        <Button android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Record"
+            android:backgroundTint="#D32F2F"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+</ScrollView>
