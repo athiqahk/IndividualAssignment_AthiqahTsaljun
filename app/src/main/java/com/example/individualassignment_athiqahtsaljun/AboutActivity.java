@@ -31,11 +31,11 @@ public class AboutActivity extends AppCompatActivity {
         tvStudentId.setText("2025117851");
         tvCourse.setText("ICT602 - Mobile Technology");
         tvCopyright.setText("© 2025 Athiqah Tsaljun Binti Muhammad Khairi. All rights reserved.");
-        tvGithubUrl.setText("https://github.com/athiqahk/IndividualAssignment_AthiqahTsaljun");
+        tvGithubUrl.setText("GitHub Repository");
 
         // ── Make the GitHub URL open in browser when tapped ──
         tvGithubUrl.setOnClickListener(v -> {
-            String url = "https://github.com/yourusername/yourrepo"; // replace with your actual URL
+            String url = "https://github.com/athiqahk/IndividualAssignment_AthiqahTsaljun"; // replace with your actual URL
             Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
             startActivity(intent);
         });

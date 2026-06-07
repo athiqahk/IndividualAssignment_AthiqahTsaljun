@@ -28,6 +28,9 @@
         <activity android:name=".DetailActivity"
             android:label="Bill Detail"
             android:parentActivityName=".RecordsActivity"/>
+        <activity android:name=".AboutActivity"
+            android:label="About"
+            android:parentActivityName=".MainActivity"/>
     </application>
 
 </manifest>
